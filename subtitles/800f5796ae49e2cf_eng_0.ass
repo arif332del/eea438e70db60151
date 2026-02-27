@@ -1,0 +1,19 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:45.54,0:01:47.42,Default,,0,0,0,,{\an8}CRIMINAL INVESTIGATION DEPARTMENT\NVIOLENT CRIME DIVISION
+Dialogue: 0,0:01:47.50,0:01:49.84,Default,,0,0,0,,{\an8}KOU SUEMITSU\NSECTION CHIEF EIICHIRO HIKIGI
+Dialogue: 0,0:03:01.33,0:03:05.38,Default,,0,0,0,,{\an8}POLICE CHIEF\NTETSU MISHIRO
+Dialogue: 0,0:18:05.40,0:18:09.11,Default,,0,0,0,,THE BOOK OF FIVE RINGS\NMUSASHI MIYAMOTO
+Dialogue: 0,0:20:01.68,0:20:04.60,Default,,0,0,0,,KARATE-DO

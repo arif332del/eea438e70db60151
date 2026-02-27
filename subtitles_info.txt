@@ -1,0 +1,42 @@
+# Subtitles for [Toonworld4all] BAKI-DOU The Invincible Samurai S01E06 1080p HEVC 10bit NF WEB-DL Multi Audio ESub
+
+Language: eng
+Title: Forced
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/1e1b9c04c3ab1bdce410a2e6f393b1c6.ass
+Filename: 800f5796ae49e2cf_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Subtitle 2
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/cc04d6aefdd5af43dae1803712ffae72.ass
+Filename: 2f9b02f14839e66c_eng_1.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Subtitle 3
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/222d143c4a195452b40ff36262fd1eac.ass
+Filename: 42bd4895a5f88d0c_eng_2.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: SDH
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/316f75ca8fba663e9a0443edc20b5a66.ass
+Filename: 140892a384a811fa_eng_3.ass
+
+--------------------------------------------------------------------------------
+
+Language: hin
+Title: Latin (Forced)
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/ae00dcebaf5ecf05063ba25c2d9b6eff.ass
+Filename: b5ebdbd4770a475c_hin_4.ass
+
+--------------------------------------------------------------------------------
+
